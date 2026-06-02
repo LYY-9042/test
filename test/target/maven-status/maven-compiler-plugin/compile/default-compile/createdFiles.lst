@@ -1,0 +1,9 @@
+com\huice\test\compent\RedisDataComponent.class
+com\huice\test\dto\OrderRequest.class
+com\huice\test\dto\UserRequest.class
+com\huice\test\mapper\UserMapper.class
+com\huice\test\service\impl\UserServiceimpl.class
+com\huice\test\dto\Result.class
+com\huice\test\service\UserService.class
+com\huice\test\controller\UserController.class
+com\huice\test\entity\User.class
